@@ -129,17 +129,7 @@ const hassan = {
   [~] AWS Cloud Architecture           ██████░░░░░░░░░░░░  Learning
 ```
 
----
 
-## `$ git log --oneline --contributions`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HassanHabibTahir&bg_color=0d1117&color=7c3aed&line=7c3aed&point=ffffff&area=true&hide_border=true&area_color=2d1b69" width="100%"/>
-
-</div>
-
----
 
 <div align="center">
 
