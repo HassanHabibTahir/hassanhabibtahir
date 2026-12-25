@@ -57,8 +57,6 @@ const hassan = {
               "DevOps", "AWS"],
   collab   : ["Flutter", "Python",
               "TypeScript"],
-  contact  : "hassanhabibtahir
-              @gmail.com",
   funFact  : "Has lovebirds 🦜"
 };
 ```
