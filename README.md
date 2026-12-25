@@ -141,30 +141,7 @@ const hassan = {
 
 ---
 
-## `$ ping connect`
-
 <div align="center">
-
-<a href="https://github.com/HassanHabibTahir">
-  <img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=7c3aed"/>
-</a>
-<a href="https://www.linkedin.com/in/hassan-habib-tahir-b1a241169/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117&color=0A66C2"/>
-</a>
-<a href="https://www.x.com/HassanHabibTah1">
-  <img src="https://img.shields.io/badge/X-Follow-0D1117?style=for-the-badge&logo=x&logoColor=white&labelColor=0D1117&color=000000"/>
-</a>
-<a href="https://hassanhabibtahir.hashnode.dev">
-  <img src="https://img.shields.io/badge/Blog-Read-0D1117?style=for-the-badge&logo=hashnode&logoColor=white&labelColor=0D1117&color=2962FF"/>
-</a>
-<a href="https://www.youtube.com/@hassanhabibtahir">
-  <img src="https://img.shields.io/badge/YouTube-Watch-0D1117?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117&color=FF0000"/>
-</a>
-<a href="mailto:hassanhabibtahir@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117&color=EA4335"/>
-</a>
-
-<br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=HassanHabibTahir&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS)
 
